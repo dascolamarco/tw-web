@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796767325|138046643036';
+const CACHE_VERSION = '1796803151|173878244092';
 /** @type {string} */
 const CACHE_PREFIX = 'TechnologicalWar-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
